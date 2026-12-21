@@ -1,12 +1,12 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "Hermes Desktop for Windows",
   "homepage": "https://github.com/jarvis-for-leo/hermes-desktop-builder",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jarvis-for-leo/hermes-desktop-builder/releases/download/desktop-v1.0.7/Hermes-1.0.7-win-x64.zip",
-      "hash": "993eb0c81acee5f3e6163456efe1df6889e3f8efd450d904404e708823af9c55"
+      "url": "https://github.com/jarvis-for-leo/hermes-desktop-builder/releases/download/desktop-v1.0.8/Hermes-1.0.8-win-x64.zip",
+      "hash": "9417a58faad40d6ccedbb9b75b10b8df172744f6d5b9327e63e0fa0862e8ad65"
     }
   },
   "shortcuts": [
